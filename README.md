@@ -24,6 +24,38 @@ The platform accepts individual threat-related text or CSV files containing mult
 - **REST API:** FastAPI-powered backend for machine learning predictions.
 - **Interactive Dashboard:** Dark-themed cybersecurity intelligence interface.
 
+## 🖥️ Application Screenshots
+
+### 1. Main Dashboard
+![ThreatLens Dashboard](screenshots/dashboard.png)
+
+### 2. Single Threat Classification
+![Single Threat Classification](screenshots/single-threat-classification.png)
+
+### 3. CSV Batch Analysis
+![CSV Batch Analysis](screenshots/csv-batch-analysis.png)
+
+### 4. CSV Batch Analysis Details
+![CSV Batch Analysis Details](screenshots/csv-batch-analysis1.png)
+
+### 5. Model Performance
+![Model Performance](screenshots/model-performance.png)
+
+### 6. Threat Analytics
+![Threat Analytics](screenshots/threat-analytics.png)
+
+### 7. Threat Analytics Overview
+![Threat Analytics Overview](screenshots/threat-analytics1.png)
+
+### 8. Threat Analytics Distribution
+![Threat Analytics Distribution](screenshots/threat-analytics2.png)
+
+### 9. Threat Analytics Charts
+![Threat Analytics Charts](screenshots/threat-analytics3.png)
+
+### 10. Analysis History
+![Analysis History](screenshots/analysis-history.png)
+
 ## Technology Stack
 
 | Component | Technology |
